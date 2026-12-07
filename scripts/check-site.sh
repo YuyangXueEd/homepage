@@ -63,6 +63,17 @@ has blogs/index.html "ViosClaw"
 has gamedev/why-silkroad/index.html "Slipways"
 has zh-cn/gamedev/why-silkroad/index.html "Slipways"
 
+# Projects section: list pages, shortcode output, menus.
+has projects/index.html "Research & Lab Tools"
+has projects/research/index.html "kubmonitor_cli"
+has projects/research/kubmonitor-cli/index.html "v0.4.0"
+has projects/research/kubmonitor-cli/index.html "https://pypi.org/project/kubmonitor-cli/"
+has projects/research/kubmonitor-cli/index.html "project-status"
+has zh-cn/projects/research/kubmonitor-cli/index.html "v0.4.0"
+has zh-cn/projects/index.html "研究与实验室工具"
+has index.html "/projects/"
+has zh-cn/index.html "/zh-cn/projects/"
+
 # --- end checks ---
 
 if [ "$failures" -gt 0 ]; then

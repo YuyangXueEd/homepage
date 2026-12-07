@@ -1,0 +1,6 @@
+projects:
+  status: "状态"
+  role: "角色"
+  view_all: "查看全部项目"
+  jump_research: "研究与实验室工具"
+  jump_builds: "个人作品"

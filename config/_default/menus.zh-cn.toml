@@ -4,6 +4,11 @@
  weight = 1
 
 [[main]]
+ name = "项目"
+ url = "/zh-cn/projects/"
+ weight = 3
+
+[[main]]
  name = "出版物"
  url = "/Publications/"
  weight = 5
