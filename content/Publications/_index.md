@@ -6,6 +6,48 @@ layout: "simple"
 
 {{< timeline >}}
 
+<h2>2026</h2>
+
+{{< timelineItem icon="star" header="✨Stress Testing Concept Erasure with Large Language Model Agents" badge="arXiv 2026" subheader="Jul, 2026" >}}
+
+<b>Yuyang Xue</b>, F Chen, Z Liu, E Moroshko, J Sun, S McDonagh, SA Tsaftaris
+<br>
+<b>Abstract</b>: Checking whether a generative model has really forgotten an erased concept is hard, and static, hand-designed evaluations miss many failure cases. We treat concept erasure evaluation as an adaptive hypothesis search, run by LLM agents that propose, critique and verify tests to widen coverage and expose concepts that erasure methods leave behind.
+<br>
+
+<a href="https://arxiv.org/abs/2607.17890">[Paper]</a>
+{{< /timelineItem >}}
+
+{{< timelineItem icon="pencil" header="TrajWiki: Source-Grounded Memory Trajectories for Long-Horizon Dialogue Agents" badge="arXiv 2026" subheader="Aug, 2026" >}}
+
+J Sun, <b>Yuyang Xue</b>, M Li, Z Yao, J Li, ..., SM Baker, H Zhou
+<br>
+A memory framework for long-horizon conversational agents that stores each memory as a source-grounded trajectory, so it stays traceable as information is updated, conflicts or goes out of date.
+<br>
+
+<a href="https://arxiv.org/abs/2608.00967">[Paper]</a>
+{{< /timelineItem >}}
+
+{{< timelineItem icon="pencil" header="PMMC: Prospective Multimodal Memory Compilation for Long-Term LVLM Agents" badge="arXiv 2026" subheader="Aug, 2026" >}}
+
+J Sun, Y Lin, <b>Yuyang Xue</b>, Y Wang, Z Yao, ..., SM Baker, H Zhou
+<br>
+A long-term memory framework for vision-language agents that predicts likely future questions and compiles multimodal memory ahead of time, moving part of the reasoning from query time to consolidation time.
+<br>
+
+<a href="https://arxiv.org/abs/2608.00962">[Paper]</a>
+{{< /timelineItem >}}
+
+{{< timelineItem icon="pencil" header="Seeing What Is Actually There: PriVE-Bench and PriVE-Tools for Counterfactual Evaluation of Agentic Visual Evidence in VLMs" badge="arXiv 2026" subheader="Jul, 2026" >}}
+
+J Sun, J Tu, <b>Yuyang Xue</b>, Y Jiang, G Xu, ..., J Sun, Y Lin
+<br>
+A counterfactual benchmark and tool set that tests whether extra visual evidence views help vision-language models answer from the image rather than from learned priors.
+<br>
+
+<a href="https://arxiv.org/abs/2607.16311">[Paper]</a>
+{{< /timelineItem >}}
+
 <h2>2025</h2>
 
 {{< timelineItem icon="star" header="✨CRCE: Coreference-Retention Concept Erasure in Text-to-Image Diffusion Models" badge="BMVC 2025" subheader="Mar, 2025" >}}
