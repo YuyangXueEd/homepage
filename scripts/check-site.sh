@@ -20,11 +20,16 @@ case "$version" in
     ;;
 esac
 
-if ! build_log="$(hugo --gc --minify --cleanDestinationDir --destination "$PUBLIC" 2>&1)"; then
-  echo "$build_log"
-  echo "FAIL: hugo build failed"
-  exit 1
-fi
+build_site() {
+  local build_log
+  if ! build_log="$(hugo --gc --minify --cleanDestinationDir --destination "$PUBLIC" 2>&1)"; then
+    echo "$build_log"
+    echo "FAIL: hugo build failed"
+    exit 1
+  fi
+}
+
+build_site
 
 # has <file-under-public> <fixed-string>: the file exists and contains the string
 has() {
@@ -73,6 +78,48 @@ has zh-cn/projects/research/kubmonitor-cli/index.html "v0.4.0"
 has zh-cn/projects/index.html "研究与实验室工具"
 has index.html "/projects/"
 has zh-cn/index.html "/zh-cn/projects/"
+
+# Homepage project rows and jump links (only non-empty rows render).
+# Minified output drops attribute quotes, so the strings below match the unquoted form.
+has index.html '<section id=research '
+has index.html 'href=#research>'
+has index.html "/projects/research/kubmonitor-cli/"
+has zh-cn/index.html "/zh-cn/projects/research/kubmonitor-cli/"
+
+# Fixture: a featured personal project with no cover image and no Chinese translation.
+# It must show on the English homepage without a broken <img>, and be skipped on /zh-cn/.
+FIXTURE="content/projects/personal/zz-fixture"
+remove_fixture() { rm -rf "$FIXTURE"; }
+check_fixtures() {
+  trap remove_fixture EXIT INT TERM
+  mkdir -p "$FIXTURE"
+  cat > "$FIXTURE/index.md" <<'MD'
+---
+title: "zz-fixture"
+summary: "Fixture project with no cover and no translation."
+status: "fixture"
+featured: true
+weight: 99
+---
+Fixture body.
+MD
+  build_site
+  has index.html "zz-fixture"
+  has index.html '<section id=builds '
+  has index.html 'href=#builds>'
+  lacks zh-cn/index.html "zz-fixture"
+  lacks index.html 'src=""'
+  # The coverless card goes straight from the link to its text body, with no <img> at all.
+  has index.html 'href=/projects/personal/zz-fixture/><div class=project-card-body>'
+  # The personal row has no zh-cn project yet, so neither the row nor its jump link renders there.
+  # (Task 4 adds Chinese personal projects and must drop these two lines.)
+  lacks zh-cn/index.html '<section id=builds '
+  lacks zh-cn/index.html 'href=#builds>'
+  remove_fixture
+  trap - EXIT INT TERM
+  build_site
+}
+check_fixtures
 
 # --- end checks ---
 

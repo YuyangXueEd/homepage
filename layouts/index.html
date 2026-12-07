@@ -12,6 +12,9 @@
 {{ end }}
 {{ end }}
 
+{{/* Featured project rows with jump links (research, then personal builds) */}}
+{{ partial "home-projects.html" . }}
+
 {{/* News & Updates section */}}
 {{ $newsPage := site.GetPage "/news" }}
 {{ with $newsPage }}
