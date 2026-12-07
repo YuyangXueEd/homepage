@@ -86,6 +86,38 @@ has index.html 'href=#research>'
 has index.html "/projects/research/kubmonitor-cli/"
 has zh-cn/index.html "/zh-cn/projects/research/kubmonitor-cli/"
 
+# All seven projects: both languages, listed on the homepage.
+for p in research/vioscope-agent research/educagent personal/purrfect-tap personal/calabash personal/linnet personal/skills-charter; do
+  has "projects/$p/index.html" "project-status"
+  has "zh-cn/projects/$p/index.html" "project-status"
+  has index.html "/projects/$p/"
+  has zh-cn/index.html "/zh-cn/projects/$p/"
+done
+has index.html 'id=builds'
+has zh-cn/index.html "个人作品"
+has projects/personal/purrfect-tap/index.html "https://apps.apple.com/app/id6801478096"
+has projects/personal/purrfect-tap/index.html "https://guesswhat-studio.github.io/purrfect-tap-site/"
+has projects/personal/purrfect-tap/index.html "Guesswhat Studio"
+lacks projects/personal/purrfect-tap/index.html "github.com/Guesswhat-Studio/purrfect-tap/"
+has projects/personal/skills-charter/index.html "0.1.0"
+has projects/personal/calabash/index.html "v0.5.7"
+for p in calabash linnet skills-charter; do lacks "projects/personal/$p/index.html" "Guesswhat Studio"; done
+has projects/research/educagent/index.html "postdoc"
+
+# lacks_anywhere <fixed-string>: no HTML file under public/ contains the string
+lacks_anywhere() {
+  local hits
+  hits="$(grep -rlF --include='*.html' -- "$1" "$PUBLIC" | head -3)"
+  if [ -n "$hits" ]; then
+    echo "FAIL: \"$1\" found in: $hits"
+    failures=$((failures + 1))
+  fi
+}
+# Unpublished games and teaching material must never appear on the site.
+for banned in "中医模拟器" "CMSimulator" "荆棘兽盟" "Thorn Pact" "BlackSector" "黑域航线" "OpenKitchen" "百川埠" "SilkRoad-Astra" "BARTender"; do
+  lacks_anywhere "$banned"
+done
+
 # Fixture: a featured personal project with no cover image and no Chinese translation.
 # It must show on the English homepage without a broken <img>, and be skipped on /zh-cn/.
 FIXTURE="content/projects/personal/zz-fixture"
@@ -111,10 +143,6 @@ MD
   lacks index.html 'src=""'
   # The coverless card goes straight from the link to its text body, with no <img> at all.
   has index.html 'href=/projects/personal/zz-fixture/><div class=project-card-body>'
-  # The personal row has no zh-cn project yet, so neither the row nor its jump link renders there.
-  # (Task 4 adds Chinese personal projects and must drop these two lines.)
-  lacks zh-cn/index.html '<section id=builds '
-  lacks zh-cn/index.html 'href=#builds>'
   remove_fixture
   trap - EXIT INT TERM
   build_site
