@@ -4,6 +4,8 @@ build:
   render: "never"
   list: "never"
 items:
+  - date: "2026年 11月"
+    text: "[EducAgent Portal](https://learn.chai.ac.uk/portal/) 正式上线，并随 [CHAI](https://www.chai.ac.uk/) 在爱丁堡 UKAIRS 2026 会议上参展。详见[项目页](/zh-cn/projects/research/educagent/)。"
   - date: "2026年 9月"
     text: "[kubmonitor_cli v0.4.0](/zh-cn/projects/research/kubmonitor-cli/) 发布。"
   - date: "2026年 9月"

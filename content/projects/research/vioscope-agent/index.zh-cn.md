@@ -1,5 +1,5 @@
 ---
-title: "VioScope-agent"
+title: "VioScope"
 summary: "服务于 VIOS 研究组的运营控制台与辅助决策 agent。"
 status: "开发中"
 role: "作者与维护者"
@@ -13,7 +13,7 @@ links:
 
 {{< project-meta >}}
 
-VioScope-agent 是爱丁堡大学 VIOS 研究组内部使用的运营控制台和辅助决策 agent，用 Mastra 和 TypeScript 构建，网页界面基于 Next.js。
+VioScope 是爱丁堡大学 VIOS 研究组内部使用的运营控制台和辅助决策 agent，用 Mastra 和 TypeScript 构建，网页界面基于 Next.js。
 
 ## 它做什么
 
@@ -27,4 +27,4 @@ VioScope-agent 是爱丁堡大学 VIOS 研究组内部使用的运营控制台�
 
 ## 当前状态
 
-VioScope-agent 正在开发中。第一个稳定的内部版本是 v0.1，之后按路线图继续增加工作流功能。
+VioScope 正在开发中。第一个稳定的内部版本是 v0.1，之后按路线图继续增加工作流功能。

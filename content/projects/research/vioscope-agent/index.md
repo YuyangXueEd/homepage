@@ -1,5 +1,5 @@
 ---
-title: "VioScope-agent"
+title: "VioScope"
 summary: "An operations console and advisory agent for the VIOS research group."
 status: "in development"
 role: "Author and maintainer"
@@ -13,7 +13,7 @@ links:
 
 {{< project-meta >}}
 
-VioScope-agent is an internal operations console and advisory agent for the workflows of the VIOS research group at the University of Edinburgh. It is built with Mastra and TypeScript, with a Next.js web interface.
+VioScope is an internal operations console and advisory agent for the workflows of the VIOS research group at the University of Edinburgh. It is built with Mastra and TypeScript, with a Next.js web interface.
 
 ## What it does
 
@@ -27,4 +27,4 @@ The code is generic and released under MIT. Group-specific data, skills and lab 
 
 ## Status
 
-VioScope-agent is in development. The first stable internal build is v0.1, and the project is working through a roadmap of further workflow features.
+VioScope is in development. The first stable internal build is v0.1, and the project is working through a roadmap of further workflow features.

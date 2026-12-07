@@ -4,6 +4,8 @@ build:
   render: "never"
   list: "never"
 items:
+  - date: "Nov, 2026"
+    text: "[EducAgent Portal](https://learn.chai.ac.uk/portal/) launched and exhibited at the UKAIRS 2026 conference in Edinburgh with [CHAI](https://www.chai.ac.uk/). See the [project page](/projects/research/educagent/)."
   - date: "Sep, 2026"
     text: "[kubmonitor_cli v0.4.0](/projects/research/kubmonitor-cli/) released."
   - date: "Sep, 2026"

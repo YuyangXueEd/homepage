@@ -7,6 +7,8 @@ featured: true
 weight: 20
 showDate: false
 links:
+  - name: "Portal"
+    url: "https://learn.chai.ac.uk/portal/"
   - name: "GitHub"
     url: "https://github.com/CHAI-UK/EducAgent"
 ---
