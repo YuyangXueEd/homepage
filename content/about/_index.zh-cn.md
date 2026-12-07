@@ -19,7 +19,7 @@ title: "关于"
 我是爱丁堡大学 VIOS 组的博士后，隶属由英国工程与自然科学研究理事会（EPSRC）资助的医疗健康人工智能与真实数据因果关系中心（CHAI）。我在爱丁堡大学工程学院读博，研究方向是机器遗忘、视觉-语言模型和医学图像处理。此前我在南安普顿大学获得计算机科学硕士学位，在福州大学获得学士学位。
 <br>
 <br>
-我的研究项目和实验室工具收在<a href="/zh-cn/projects/research/">研究与实验室工具</a>。实验室之外我做的软件，包括自己在用的应用和工具，收在<a href="/zh-cn/projects/personal/">个人作品</a>。
+我的研究项目和实验室工具收在<a href="/zh-cn/projects/research/">研究与实验室工具</a>。我做的应用和工具收在<a href="/zh-cn/projects/personal/">个人作品</a>。
 <br>
 <br>
 我参与撰写了超过 25 篇学术论文，拥有两项技术专利。我在 2024 年 ISBI 组织过一场教程，在 CVPR、MICCAI 等会议上做过报告，经常担任 CVPR、ICLR、ECCV、MICCAI、ISBI 等会议以及 TNNLS、TMI、MedAI 等期刊的审稿人。我是 IEEE 和 ISMRM 会员。简历在这里：<a href="docs/Yuyang_CV.pdf">英文简历</a>, <a href="docs/zh_Yuyang_CV.pdf">中文简历</a>。

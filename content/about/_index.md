@@ -19,7 +19,7 @@ Hello, I am Yuyang.
 I am a Postdoctoral Researcher in the VIOS group at the University of Edinburgh, affiliated with the UK EPSRC-funded Center for Healthcare AI and Real Data Causality AI (CHAI). I did my Ph.D. in the Department of Engineering at Edinburgh, on machine unlearning, vision-language models and medical imaging. Before that I studied Computer Science for my Master's at the University of Southampton and my Bachelor's at Fuzhou University.
 <br>
 <br>
-My research projects and lab tools are collected under <a href="/projects/research/">Research & Lab Tools</a>. Software I build outside the lab, including apps and tools I use myself, is under <a href="/projects/personal/">Things I Build</a>.
+My research projects and lab tools are collected under <a href="/projects/research/">Research & Lab Tools</a>. Apps and tools I have built are under <a href="/projects/personal/">Things I Build</a>.
 <br>
 <br>
 I have co-authored over 25 publications and hold two technical patents. I organized a tutorial at ISBI 2024, have presented at CVPR and MICCAI, and review regularly for venues such as CVPR, ICLR, ECCV, MICCAI, ISBI, TNNLS, TMI and MedAI. I am a member of IEEE and ISMRM. My CV is here: <a href="docs/Yuyang_CV.pdf">CV</a>, <a href="docs/zh_Yuyang_CV.pdf">Chinese CV</a>.
