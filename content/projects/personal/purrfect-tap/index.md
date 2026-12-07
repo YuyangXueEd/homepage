@@ -15,7 +15,7 @@ links:
 
 {{< project-meta >}}
 
-Purrfect Tap is a one-thumb reflex game for Apple Watch, published by Guesswhat Studio. It is free. In China it goes by the name 撸猫高手.
+Purrfect Tap is a one-thumb reflex game for Apple Watch, published by Guesswhat Studio. It is free. Its Chinese name on the App Store is 完美喵击.
 
 ## How it plays
 
@@ -27,4 +27,4 @@ There are four cats and five scenes. One of each is free, and the rest are unloc
 
 ## Status
 
-Version 1.1 was released on the App Store on 2026-08-20. The source code is private.
+The game first released on the App Store on 2026-08-20, and version 1.1 followed on 2026-08-22. It is not available in the mainland China store. The source code is private.

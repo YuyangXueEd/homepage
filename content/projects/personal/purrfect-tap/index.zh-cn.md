@@ -1,5 +1,5 @@
 ---
-title: "Purrfect Tap（撸猫高手）"
+title: "Purrfect Tap（完美喵击）"
 summary: "一款 Apple Watch 上的单指反应小游戏。"
 status: "v1.1 已上架 App Store"
 role: "作者与维护者"
@@ -15,7 +15,7 @@ links:
 
 {{< project-meta >}}
 
-Purrfect Tap（中文名《撸猫高手》）是一款 Apple Watch 上的单指反应游戏，由 Guesswhat Studio 出品，免费。
+Purrfect Tap（App Store 中文名《完美喵击》）是一款 Apple Watch 上的单指反应游戏，由 Guesswhat Studio 出品，免费。
 
 ## 玩法
 
@@ -27,4 +27,4 @@ Purrfect Tap（中文名《撸猫高手》）是一款 Apple Watch 上的单指�
 
 ## 当前状态
 
-1.1 版于 2026-08-20 在 App Store 上架。源码不公开。
+游戏于 2026-08-20 首次上架 App Store，1.1 版于 2026-08-22 发布。中国大陆区 App Store 暂不可用。源码不公开。

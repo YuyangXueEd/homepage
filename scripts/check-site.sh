@@ -114,6 +114,9 @@ lacks_anywhere() {
   fi
 }
 # Unpublished games and teaching material must never appear on the site.
+has zh-cn/projects/personal/purrfect-tap/index.html "完美喵击"
+# The Chinese store name is 完美喵击; 撸猫高手 was a wrong name and must not return.
+lacks_anywhere "撸猫高手"
 for banned in "中医模拟器" "CMSimulator" "荆棘兽盟" "Thorn Pact" "BlackSector" "黑域航线" "OpenKitchen" "百川埠" "SilkRoad-Astra" "BARTender"; do
   lacks_anywhere "$banned"
 done
