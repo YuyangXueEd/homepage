@@ -1,9 +1,17 @@
 ---
 title: "新闻与动态"
-_build:
+build:
   render: "never"
   list: "never"
 items:
+  - date: "2026年 11月"
+    text: "[EducAgent Portal](https://learn.chai.ac.uk/portal/) 正式上线，并随 [CHAI](https://www.chai.ac.uk/) 在爱丁堡 UKAIRS 2026 会议上参展。欢迎访问 [learn.chai.ac.uk](https://learn.chai.ac.uk/) 体验。"
+  - date: "2026年 9月"
+    text: "[kubmonitor_cli v0.4.0](/zh-cn/projects/research/kubmonitor-cli/) 发布。"
+  - date: "2026年 9月"
+    text: "[Enhanced ELM](https://chromewebstore.google.com/detail/enhanced-elm/edofogjhmphlpkmldacibdbibfamnnbp) 上架 Chrome 应用商店。"
+  - date: "2026年 8月"
+    text: "[Purrfect Tap（完美喵击）](/zh-cn/projects/personal/purrfect-tap/) 上架 App Store，支持 Apple Watch。"
   - date: "2026年 2月"
     text: "在爱丁堡大学顺利通过了博士答辩。🎓"
   - date: "2025年 8月"

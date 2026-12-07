@@ -4,19 +4,16 @@
  weight = 1
 
 [[main]]
+ name = "项目"
+ url = "/zh-cn/projects/"
+ weight = 3
+
+[[main]]
  name = "出版物"
  url = "/Publications/"
  weight = 5
 
-[[main]]
- name = "博客"
- url = "/blogs/"
- weight = 10
-
-[[main]]
- name = "游戏开发"
- url = "/gamedev/"
- weight = 15
+# 博客 (weight 10) 与 游戏开发 (weight 15) 暂时隐藏。
 
 [[main]]
  name = "其他"
@@ -36,5 +33,5 @@
 
 [[main]]
  name = "标签"
- url = "/tags/"
+ url = "/zh-cn/tags/"
  weight = 30

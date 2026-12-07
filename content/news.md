@@ -1,9 +1,17 @@
 ---
 title: "News & Updates"
-_build:
+build:
   render: "never"
   list: "never"
 items:
+  - date: "Nov, 2026"
+    text: "[EducAgent Portal](https://learn.chai.ac.uk/portal/) launched and exhibited at the UKAIRS 2026 conference in Edinburgh with [CHAI](https://www.chai.ac.uk/). Try it at [learn.chai.ac.uk](https://learn.chai.ac.uk/)."
+  - date: "Sep, 2026"
+    text: "[kubmonitor_cli v0.4.0](/projects/research/kubmonitor-cli/) released."
+  - date: "Sep, 2026"
+    text: "[Enhanced ELM](https://chromewebstore.google.com/detail/enhanced-elm/edofogjhmphlpkmldacibdbibfamnnbp) available on the Chrome Web Store."
+  - date: "Aug, 2026"
+    text: "[Purrfect Tap](/projects/personal/purrfect-tap/) released on the App Store for Apple Watch."
   - date: "Feb, 2026"
     text: "Passed my PhD Viva at the University of Edinburgh. 🎓"
   - date: "Aug, 2025"

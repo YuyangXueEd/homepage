@@ -16,19 +16,17 @@
  weight = 1
 
 [[main]]
+ name = "Projects"
+ pageRef = "projects"
+ weight = 3
+
+[[main]]
  name = "Publications"
  pageRef = "Publications"
  weight = 5
 
-[[main]]
- name = "Blogs"
- pageRef = "blogs"
- weight = 10
-
-[[main]]
- name = "GameDev"
- pageRef = "gamedev"
- weight = 15
+# Blogs (weight 10) and GameDev (weight 15) are hidden for now; see
+# content/blogs/_index.md and content/gamedev/_index.md.
 
 [[main]]
  name = "Miscs"

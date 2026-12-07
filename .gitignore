@@ -21,3 +21,4 @@ resources/_gen
 .agents/
 .claude/
 skills-lock.json
+content/projects/personal/zz-fixture/

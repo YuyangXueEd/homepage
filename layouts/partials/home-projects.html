@@ -1,0 +1,54 @@
+{{/* Homepage project rows: one per sub-section of /projects, each listing its featured
+     projects by weight, plus jump links under the hero. A row with no featured project in
+     the current language renders nothing, and neither does its jump link. */}}
+{{ $tracks := slice
+  (dict "path" "/projects/research" "id" "research" "jump" "projects.jump_research")
+  (dict "path" "/projects/personal" "id" "builds" "jump" "projects.jump_builds")
+}}
+{{ $rows := slice }}
+{{ range $tracks }}
+  {{ $track := . }}
+  {{ with site.GetPage .path }}
+    {{ $items := (where .RegularPages "Params.featured" true).ByWeight }}
+    {{ if $items }}
+      {{ $rows = $rows | append (dict "id" $track.id "jump" $track.jump "section" . "items" $items) }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+
+{{ with $rows }}
+<div class="home-projects">
+  <nav class="home-projects-jump" aria-label="{{ i18n "projects.jump_label" }}">
+    {{ range . }}
+    <a href="#{{ .id }}">{{ i18n .jump }}</a>
+    {{ end }}
+  </nav>
+
+  {{ range . }}
+  <section id="{{ .id }}" class="home-projects-row">
+    <div class="home-projects-head">
+      <h2>{{ .section.Title }}</h2>
+      <a href="{{ .section.RelPermalink }}">{{ i18n "projects.view_all" }} &rarr;</a>
+    </div>
+    <div class="home-projects-grid">
+      {{ range .items }}
+      <a class="project-card" href="{{ .RelPermalink }}">
+        {{ with .Resources.GetMatch "featured*" }}
+          {{ $cover := . }}
+          {{ if not (in (slice "svg" "gif") .MediaType.SubType) }}
+            {{ $cover = .Fill "640x360 Center" }}
+          {{ end }}
+          <img class="project-card-cover" src="{{ $cover.RelPermalink }}" alt="" loading="lazy" width="640" height="360">
+        {{ end }}
+        <div class="project-card-body">
+          <h3>{{ .Title }}</h3>
+          {{ with .Params.summary }}<p>{{ . }}</p>{{ end }}
+          {{ with .Params.status }}<span class="project-status">{{ . }}</span>{{ end }}
+        </div>
+      </a>
+      {{ end }}
+    </div>
+  </section>
+  {{ end }}
+</div>
+{{ end }}

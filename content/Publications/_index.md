@@ -6,6 +6,56 @@ layout: "simple"
 
 {{< timeline >}}
 
+<h2>2026</h2>
+
+{{< timelineItem icon="star" header="✨STACE: Stress Testing Concept Erasure with Large Language Model Agents" badge="arXiv 2026" subheader="Jul, 2026" >}}
+
+<img src="stress-test.jpg" width="250px" style="float:left;margin-right:10px">
+
+<b>Yuyang Xue</b>, F Chen, Z Liu, E Moroshko, J Sun, S McDonagh, SA Tsaftaris
+<br>
+<b>Abstract</b>: Checking whether a generative model has really forgotten an erased concept is hard, and static, hand-designed evaluations miss many failure cases. We treat concept erasure evaluation as an adaptive hypothesis search, run by LLM agents that propose, critique and verify tests to widen coverage and expose concepts that erasure methods leave behind.
+<br>
+
+<a href="https://arxiv.org/abs/2607.17890">[Paper]</a>
+{{< /timelineItem >}}
+
+{{< timelineItem icon="pencil" header="TrajWiki: Source-Grounded Memory Trajectories for Long-Horizon Dialogue Agents" badge="arXiv 2026" subheader="Aug, 2026" >}}
+
+<img src="trajwiki.jpg" width="250px" style="float:left;margin-right:10px">
+
+J Sun, <b>Yuyang Xue</b>, M Li, Z Yao, J Li, ..., SM Baker, H Zhou
+<br>
+A memory framework for long-horizon conversational agents that stores each memory as a source-grounded trajectory, so it stays traceable as information is updated, conflicts or goes out of date.
+<br>
+
+<a href="https://arxiv.org/abs/2608.00967">[Paper]</a>
+{{< /timelineItem >}}
+
+{{< timelineItem icon="pencil" header="PMMC: Prospective Multimodal Memory Compilation for Long-Term LVLM Agents" badge="arXiv 2026" subheader="Aug, 2026" >}}
+
+<img src="pmmc.jpg" width="250px" style="float:left;margin-right:10px">
+
+J Sun, Y Lin, <b>Yuyang Xue</b>, Y Wang, Z Yao, ..., SM Baker, H Zhou
+<br>
+A long-term memory framework for vision-language agents that predicts likely future questions and compiles multimodal memory ahead of time, moving part of the reasoning from query time to consolidation time.
+<br>
+
+<a href="https://arxiv.org/abs/2608.00962">[Paper]</a>
+{{< /timelineItem >}}
+
+{{< timelineItem icon="pencil" header="Seeing What Is Actually There: PriVE-Bench and PriVE-Tools for Counterfactual Evaluation of Agentic Visual Evidence in VLMs" badge="arXiv 2026" subheader="Jul, 2026" >}}
+
+<img src="prive-bench.jpg" width="250px" style="float:left;margin-right:10px">
+
+J Sun, J Tu, <b>Yuyang Xue</b>, Y Jiang, G Xu, ..., J Sun, Y Lin
+<br>
+A counterfactual benchmark and tool set that tests whether extra visual evidence views help vision-language models answer from the image rather than from learned priors.
+<br>
+
+<a href="https://arxiv.org/abs/2607.16311">[Paper]</a>
+{{< /timelineItem >}}
+
 <h2>2025</h2>
 
 {{< timelineItem icon="star" header="✨CRCE: Coreference-Retention Concept Erasure in Text-to-Image Diffusion Models" badge="BMVC 2025" subheader="Mar, 2025" >}}
@@ -22,6 +72,8 @@ layout: "simple"
 
 {{< timelineItem icon="code" header="SWiFT: Soft-Mask Weight Fine-tuning for Bias Mitigation" badge="MELBA 2025" subheader="Aug, 2025" >}}
 
+<img src="SWiFT.jpg" width="250px" style="float:left;margin-right:10px">
+
 J Yan, F Chen, <b>Yuyang Xue</b>, Y Du, K Vilouras, SA Tsaftaris, S McDonagh
 <br>
 <b>Abstract</b>: SWiFT finds the relative and distinct contributions of model parameters to both bias and predictive performance, applying a two-step fine-tuning process with different gradient flows per parameter. The method consistently reduces model bias while maintaining competitive or superior diagnostic accuracy across dermatological and chest X-ray datasets, requiring only a small external dataset.
@@ -31,6 +83,8 @@ J Yan, F Chen, <b>Yuyang Xue</b>, Y Du, K Vilouras, SA Tsaftaris, S McDonagh
 {{< /timelineItem >}}
 
 {{< timelineItem icon="pencil" header="The State-of-the-Art in Cardiac MRI Reconstruction: Results of the CMRxRecon Challenge in MICCAI 2023" badge="Medical Image Analysis 2025" subheader="2025" >}}
+
+<img src="cmrxrecon.jpg" width="250px" style="float:left;margin-right:10px">
 
 J Lyu, C Qin, S Wang, F Wang, ..., <b>Yuyang Xue</b>, ..., SA Tsaftaris
 <br>
@@ -42,6 +96,8 @@ The CMRxRecon challenge at MICCAI 2023 benchmarked deep learning-based cardiac M
 {{< /timelineItem >}}
 
 {{< timelineItem icon="pencil" header="Do Generative Models Learn Rare Generative Factors?" badge="Frontiers in AI 2025" subheader="2025" >}}
+
+<img src="rare-factors.jpg" width="250px" style="float:left;margin-right:10px">
 
 F Haider, E Moroshko, <b>Yuyang Xue</b>, SA Tsaftaris
 <br>
@@ -111,6 +167,8 @@ A parameter-efficient fine-tuning framework that adapts a pretrained single-imag
 
 {{< timelineItem icon="pencil" header="Towards Real-World Stereo Image Super-Resolution via Hybrid Degradation Model and Discriminator for Implied Stereo Image Information" badge="Expert Systems with Applications 2024" subheader="2024" >}}
 
+<img src="realstereo.jpg" width="250px" style="float:left;margin-right:10px">
+
 Y Zhou, <b>Yuyang Xue</b>, J Bi, W He, X Zhang, J Zhang, W Deng, R Nie, J Lan, Q Gao, T Tong
 <br>
 A real-world stereo image super-resolution method combining a hybrid degradation pipeline with a discriminator that leverages cross-view stereo consistency information.
@@ -138,6 +196,8 @@ A blind SR network that jointly estimates degradation kernels and exploits struc
 
 {{< timelineItem icon="pencil" header="ASteISR: Adapting Single Image Super-Resolution Pre-Trained Model for Efficient Stereo Image Super-Resolution" badge="arXiv 2024" subheader="Jul, 2024" >}}
 
+<img src="asteisr.jpg" width="250px" style="float:left;margin-right:10px">
+
 Y Zhou, <b>Yuyang Xue</b>, W Deng, X Zhang, Q Gao, T Tong
 <br>
 A method to efficiently adapt powerful single-image SR pre-trained models to stereo image SR via lightweight cross-view interaction modules.
@@ -163,6 +223,8 @@ A method to efficiently adapt powerful single-image SR pre-trained models to ste
 
 {{< timelineItem icon="pencil" header="Unveiling Fairness Biases in Deep Learning-Based Brain MRI Reconstruction" badge="CLIP@MICCAI 2023" subheader="Sep, 2023" >}}
 
+<img src="fairness-recon.jpg" width="250px" style="float:left;margin-right:10px">
+
 Y Du, <b>Yuyang Xue</b>, R Dharmakumar, SA Tsaftaris
 <br>
 The first fairness analysis in deep learning-based brain MRI reconstruction, revealing statistically significant performance biases between gender and age subgroups. The study implements baseline ERM and rebalancing strategies to explore sources of unfairness.
@@ -173,6 +235,8 @@ The first fairness analysis in deep learning-based brain MRI reconstruction, rev
 
 {{< timelineItem icon="pencil" header="Stereo Cross Global Learnable Attention Module for Stereo Image Super-Resolution" badge="CVPR Workshop 2023" subheader="Jun, 2023" >}}
 
+<img src="scglam.jpg" width="250px" style="float:left;margin-right:10px">
+
 Y Zhou, <b>Yuyang Xue</b>, W Deng, R Nie, J Zhang, J Pu, Q Gao, J Lan, T Tong
 <br>
 A plug-and-play Stereo Cross Global Learnable Attention Module (SCGLAM) that captures long-range cross-view dependencies, outperforming prior methods on severely degraded low-resolution stereo pairs.
@@ -182,6 +246,8 @@ A plug-and-play Stereo Cross Global Learnable Attention Module (SCGLAM) that cap
 {{< /timelineItem >}}
 
 {{< timelineItem icon="pencil" header="Using Less Annotation Workload to Establish a Pathological Auxiliary Diagnosis System for Gastric Cancer" badge="Cell Reports Medicine 2023" subheader="Apr, 2023" >}}
+
+<img src="gastric-annotation.jpg" width="250px" style="float:left;margin-right:10px">
 
 J Lan, M Chen, J Wang, M Du, Z Wu, H Zhang, <b>Yuyang Xue</b>, T Wang, L Chen, C Xu, et al.
 <br>
@@ -280,6 +346,8 @@ An automatic colorization algorithm leveraging foreground semantic segmentation 
 
 {{< timelineItem icon="star" header="✨Attention Based Image Compression Post-Processing Convolutional Neural Network" badge="CVPR Workshop 2019" subheader="Jun, 2019" >}}
 
+<img src="compression.jpg" width="250px" style="float:left;margin-right:10px">
+
 <b>Yuyang Xue</b>, J Su
 <br>
 <b>Abstract</b>: A post-processing CNN leveraging attention mechanisms to reduce compression artifacts in learned image codecs. By focusing attention on regions with the most severe distortions, the network improves perceptual quality without modifying the underlying compression algorithm.
@@ -288,6 +356,8 @@ An automatic colorization algorithm leveraging foreground semantic segmentation 
 {{< /timelineItem >}}
 
 {{< timelineItem icon="pencil" header="Stain Style Transfer using Transitive Adversarial Networks" badge="MICCAI Workshop 2019" subheader="2019" >}}
+
+<img src="stain-transfer.jpg" width="250px" style="float:left;margin-right:10px">
 
 S Cai, <b>Yuyang Xue</b>, Q Gao, M Du, G Chen, H Zhang, T Tong
 <br>

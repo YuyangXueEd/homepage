@@ -1,0 +1,12 @@
+{{- $p := .Page -}}
+<div class="project-meta not-prose mb-6">
+  <p class="project-facts">
+    {{- with $p.Params.status }}<span class="project-status">{{ . }}</span>{{ end -}}
+    {{- with $p.Params.role }}<span class="project-role">{{ i18n "projects.role" }}{{ . }}</span>{{ end -}}
+  </p>
+  {{- with $p.Params.links }}
+  <p class="project-links">
+    {{- range . }}<a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .name }}</a>{{ end -}}
+  </p>
+  {{- end }}
+</div>
