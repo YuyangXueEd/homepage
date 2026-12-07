@@ -4,6 +4,12 @@ build:
   render: "never"
   list: "never"
 items:
+  - date: "Sep, 2026"
+    text: "[kubmonitor_cli v0.4.0](/projects/research/kubmonitor-cli/) released."
+  - date: "Sep, 2026"
+    text: "[Enhanced ELM](https://chromewebstore.google.com/detail/enhanced-elm/edofogjhmphlpkmldacibdbibfamnnbp) available on the Chrome Web Store."
+  - date: "Aug, 2026"
+    text: "[Purrfect Tap](/projects/personal/purrfect-tap/) released on the App Store for Apple Watch."
   - date: "Feb, 2026"
     text: "Passed my PhD Viva at the University of Edinburgh. 🎓"
   - date: "Aug, 2025"

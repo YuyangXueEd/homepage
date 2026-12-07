@@ -16,8 +16,8 @@ title = "Yuyang's Blog"
 [params.author]
   name = "Yuyang Xue"
   image = "img/me.jpeg"
-  headline = "PhD, University of Edinburgh"
-  bio = "PhD, University of Edinburgh"
+  headline = "Postdoctoral Researcher, VIOS, University of Edinburgh"
+  bio = "Postdoctoral Researcher, VIOS, University of Edinburgh"
   links = [
     { email = "mailto:yuyang.xue@ed.ac.uk" },
 #     { link = "https://link-to-some-website.com/" },
@@ -64,5 +64,4 @@ title = "Yuyang's Blog"
     { x-twitter = "https://x.com/yuyang_xue_ed" },
 #     { whatsapp = "https://wa.me/phone-number" },
 #     { youtube = "https://youtube.com/username" },
-    { ko-fi = "https://ko-fi.com/username" },
   ]

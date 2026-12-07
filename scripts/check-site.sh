@@ -79,6 +79,30 @@ has zh-cn/projects/index.html "研究与实验室工具"
 has index.html "/projects/"
 has zh-cn/index.html "/zh-cn/projects/"
 
+# About, author headline, 2026 news.
+has about/index.html "Postdoctoral"
+has about/index.html "VIOS"
+has about/index.html "CHAI"
+has about/index.html "/projects/research/"
+has about/index.html "/projects/personal/"
+has about/index.html "Professional Services"
+has about/index.html "Yuyang_CV.pdf"
+has zh-cn/about/index.html "博士后"
+has zh-cn/about/index.html "/zh-cn/projects/research/"
+has zh-cn/about/index.html "/zh-cn/projects/personal/"
+lacks about/index.html "Dr. Yuyang Xue"
+lacks zh-cn/about/index.html "薛雨阳博士"
+has index.html "Postdoctoral Researcher, VIOS, University of Edinburgh"
+has zh-cn/index.html "爱丁堡大学 VIOS 组博士后"
+lacks index.html "ko-fi.com/username"
+lacks zh-cn/index.html "ko-fi.com/username"
+has index.html "released on the App Store for Apple Watch"
+has index.html "https://chromewebstore.google.com/detail/enhanced-elm/edofogjhmphlpkmldacibdbibfamnnbp"
+has index.html "kubmonitor_cli v0.4.0"
+has zh-cn/index.html "https://chromewebstore.google.com/detail/enhanced-elm/edofogjhmphlpkmldacibdbibfamnnbp"
+has zh-cn/index.html "Purrfect Tap（完美喵击）</a> 上架"
+has zh-cn/index.html "kubmonitor_cli v0.4.0"
+
 # Homepage project rows and jump links (only non-empty rows render).
 # Minified output drops attribute quotes, so the strings below match the unquoted form.
 has index.html '<section id=research '
