@@ -13,15 +13,7 @@
  url = "/Publications/"
  weight = 5
 
-[[main]]
- name = "博客"
- url = "/blogs/"
- weight = 10
-
-[[main]]
- name = "游戏开发"
- url = "/zh-cn/gamedev/"
- weight = 15
+# 博客 (weight 10) 与 游戏开发 (weight 15) 暂时隐藏。
 
 [[main]]
  name = "其他"

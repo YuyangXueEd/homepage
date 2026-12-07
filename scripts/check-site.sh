@@ -64,9 +64,7 @@ has zh-cn/index.html "新闻与动态"
 has about/index.html "Professional Services"
 has about/index.html "typeit"
 has publications/index.html "CRCE"
-has blogs/index.html "ViosClaw"
-has gamedev/why-silkroad/index.html "Slipways"
-has zh-cn/gamedev/why-silkroad/index.html "Slipways"
+# (Blogs and GameDev are hidden for now; see the "Hidden sections" checks below.)
 
 # Projects section: list pages, shortcode output, menus.
 has projects/index.html "Research & Lab Tools"
@@ -146,6 +144,26 @@ lacks_anywhere "撸猫高手"
 for banned in "中医模拟器" "CMSimulator" "荆棘兽盟" "Thorn Pact" "BlackSector" "黑域航线" "OpenKitchen" "百川埠" "SilkRoad-Astra" "BARTender"; do
   lacks_anywhere "$banned"
 done
+
+# Hidden sections: Blogs and GameDev have no section pages and no menu links.
+# Old blog posts still resolve so existing inbound links keep working;
+# GameDev (about an unreleased game) is not published at all.
+absent() {
+  if [ -e "$PUBLIC/$1" ]; then
+    echo "FAIL: $1 should not be published"
+    failures=$((failures + 1))
+  fi
+}
+absent blogs/index.html
+absent gamedev
+absent zh-cn/gamedev
+for page in index.html zh-cn/index.html about/index.html projects/index.html; do
+  lacks "$page" "/blogs/"
+  lacks "$page" "/gamedev/"
+done
+lacks_anywhere "why-silkroad"
+lacks sitemap.xml "/blogs/"
+has blogs/20260319-building-viosclaw-writing-my-own-claw/index.html "ViosClaw"
 
 # Fixture: a featured personal project with no cover image and no Chinese translation.
 # It must show on the English homepage without a broken <img>, and be skipped on /zh-cn/.
