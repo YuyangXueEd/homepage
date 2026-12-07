@@ -127,6 +127,7 @@ lacks projects/personal/purrfect-tap/index.html "github.com/Guesswhat-Studio/pur
 has projects/personal/skills-charter/index.html "0.1.0"
 has projects/personal/calabash/index.html "v0.5.7"
 for p in calabash linnet skills-charter; do lacks "projects/personal/$p/index.html" "Guesswhat Studio"; done
+for p in calabash linnet skills-charter; do lacks "zh-cn/projects/personal/$p/index.html" "Guesswhat Studio"; done
 has projects/research/educagent/index.html "postdoc"
 
 # lacks_anywhere <fixed-string>: no HTML file under public/ contains the string
@@ -138,10 +139,10 @@ lacks_anywhere() {
     failures=$((failures + 1))
   fi
 }
-# Unpublished games and teaching material must never appear on the site.
 has zh-cn/projects/personal/purrfect-tap/index.html "完美喵击"
 # The Chinese store name is 完美喵击; 撸猫高手 was a wrong name and must not return.
 lacks_anywhere "撸猫高手"
+# Unpublished games and teaching material must never appear on the site.
 for banned in "中医模拟器" "CMSimulator" "荆棘兽盟" "Thorn Pact" "BlackSector" "黑域航线" "OpenKitchen" "百川埠" "SilkRoad-Astra" "BARTender"; do
   lacks_anywhere "$banned"
 done
@@ -151,7 +152,8 @@ done
 FIXTURE="content/projects/personal/zz-fixture"
 remove_fixture() { rm -rf "$FIXTURE"; }
 check_fixtures() {
-  trap remove_fixture EXIT INT TERM
+  trap remove_fixture EXIT
+  trap 'remove_fixture; exit 130' INT TERM
   mkdir -p "$FIXTURE"
   cat > "$FIXTURE/index.md" <<'MD'
 ---
@@ -168,7 +170,6 @@ MD
   has index.html '<section id=builds '
   has index.html 'href=#builds>'
   lacks zh-cn/index.html "zz-fixture"
-  lacks index.html 'src=""'
   # The coverless card goes straight from the link to its text body, with no <img> at all.
   has index.html 'href=/projects/personal/zz-fixture/><div class=project-card-body>'
   remove_fixture

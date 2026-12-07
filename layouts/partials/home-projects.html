@@ -18,7 +18,7 @@
 
 {{ with $rows }}
 <div class="home-projects">
-  <nav class="home-projects-jump">
+  <nav class="home-projects-jump" aria-label="{{ i18n "projects.jump_label" }}">
     {{ range . }}
     <a href="#{{ .id }}">{{ i18n .jump }}</a>
     {{ end }}

@@ -20,7 +20,7 @@
 
 [[main]]
  name = "游戏开发"
- url = "/gamedev/"
+ url = "/zh-cn/gamedev/"
  weight = 15
 
 [[main]]
@@ -41,5 +41,5 @@
 
 [[main]]
  name = "标签"
- url = "/tags/"
+ url = "/zh-cn/tags/"
  weight = 30

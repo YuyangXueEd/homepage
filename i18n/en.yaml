@@ -1,6 +1,6 @@
 projects:
-  status: "Status"
-  role: "Role"
-  view_all: "View all projects"
+  role: "Role: "
+  view_all: "View all"
+  jump_label: "Project sections"
   jump_research: "Research & Lab Tools"
   jump_builds: "Things I Build"

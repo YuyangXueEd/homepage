@@ -23,7 +23,7 @@ The capability layer covers theme-meeting support, project planning, pre-submiss
 
 ## Open code, private data
 
-The code is generic and released under Apache-2.0. Group-specific data, skills and lab material stay outside the repository, in a separate datastore.
+The code is generic and released under MIT. Group-specific data, skills and lab material stay outside the repository, in a separate datastore.
 
 ## Status
 
