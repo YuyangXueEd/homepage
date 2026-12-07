@@ -1,6 +1,6 @@
 ---
 title: "新闻与动态"
-_build:
+build:
   render: "never"
   list: "never"
 items:

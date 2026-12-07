@@ -1,10 +1,15 @@
 {{ define "main" }}
-{{/* Render the configured homepage layout (hero, profile, etc.) */}}
+{{/* Render the configured homepage layout (hero, profile, etc.); mirrors Blowfish v3 layouts/index.html.
+     The theme's trailing recent-articles section is intentionally omitted. */}}
+{{ if .Site.Params.homepage.layoutSwitcher | default false }}
+{{ partial "home/layout-switcher.html" . }}
+{{ else }}
 {{ $partial := print "home/" .Site.Params.homepage.layout ".html" }}
 {{ if templates.Exists ( printf "partials/%s" $partial ) }}
 {{ partial $partial . }}
 {{ else }}
 {{ partial "home/profile.html" . }}
+{{ end }}
 {{ end }}
 
 {{/* News & Updates section */}}
