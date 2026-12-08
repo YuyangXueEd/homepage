@@ -7,7 +7,7 @@ items:
   - date: "2026年 11月"
     text: "[EducAgent Portal](https://learn.chai.ac.uk/portal/) 正式上线，并随 [CHAI](https://www.chai.ac.uk/) 在爱丁堡 UKAIRS 2026 会议上参展。欢迎访问 [learn.chai.ac.uk](https://learn.chai.ac.uk/) 体验。"
   - date: "2026年 11月"
-    text: "入选 [Google Antigravity](https://antigravity.google/) 科研计划，获得六个月最高档 Gemini 4 Argon 与 Carbon 使用权限用于科研。"
+    text: "入选 [Google Antigravity](https://antigravity.google/) 科研计划。"
   - date: "2026年 11月"
     text: "获批 OpenAI ChatGPT for Academic Researchers 学术研究者计划。"
   - date: "2026年 9月"

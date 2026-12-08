@@ -7,7 +7,7 @@ items:
   - date: "Nov, 2026"
     text: "[EducAgent Portal](https://learn.chai.ac.uk/portal/) launched and exhibited at the UKAIRS 2026 conference in Edinburgh with [CHAI](https://www.chai.ac.uk/). Try it at [learn.chai.ac.uk](https://learn.chai.ac.uk/)."
   - date: "Nov, 2026"
-    text: "Accepted into the [Google Antigravity](https://antigravity.google/) science program: six months of top-tier access to Gemini 4 Argon and Carbon for research."
+    text: "Accepted into the [Google Antigravity](https://antigravity.google/) science program."
   - date: "Nov, 2026"
     text: "Approved for OpenAI's ChatGPT for Academic Researchers program."
   - date: "Sep, 2026"
