@@ -11,7 +11,7 @@ items:
   - date: "Nov, 2026"
     text: "Approved for OpenAI's ChatGPT for Academic Researchers program."
   - date: "Sep, 2026"
-    text: "Awarded USD 5,000 in [Google Cloud Research Credits](https://cloud.google.com/edu/researchers)."
+    text: "Awarded USD 5,000 in [Google Cloud Research Credits](https://cloud.google.com/edu/researchers) for the [EducAgent](/projects/research/educagent/) project."
   - date: "Sep, 2026"
     text: "[kubmonitor_cli v0.4.0](/projects/research/kubmonitor-cli/) released."
   - date: "Sep, 2026"

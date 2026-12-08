@@ -11,7 +11,7 @@ items:
   - date: "2026年 11月"
     text: "获批 OpenAI ChatGPT for Academic Researchers 学术研究者计划。"
   - date: "2026年 9月"
-    text: "获得 5000 美元 [Google Cloud 研究经费](https://cloud.google.com/edu/researchers)（Google Cloud Research Credits）。"
+    text: "获得 5000 美元 [Google Cloud 研究经费](https://cloud.google.com/edu/researchers)（Google Cloud Research Credits），用于 [EducAgent](/zh-cn/projects/research/educagent/) 项目。"
   - date: "2026年 9月"
     text: "[kubmonitor_cli v0.4.0](/zh-cn/projects/research/kubmonitor-cli/) 发布。"
   - date: "2026年 9月"
